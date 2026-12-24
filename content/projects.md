@@ -12,6 +12,7 @@
 
 ## Notebooks and prototypes
 
+- [Calibrate before reacquiring — SEM microscopy project](https://sem-scan-console.stochasticcockatoo.chatgpt.site/project.html)
 - [Same Initial Stiffness, Different Collagen-Network Relaxation](https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/)
 - [Living Collagen Matter research index](https://humanavianaisymbiosis.wordpress.com/research-index/)
 - [Aging Regimes Lab](https://github.com/InquilineKea/fedichev-aging-3d)
