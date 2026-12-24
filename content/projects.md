@@ -12,7 +12,6 @@
 
 ## Notebooks and prototypes
 
-- [Some things I’ve created/built](https://app.notion.com/p/3ad63368162581159b84e8773795ca42)
 - [Same Initial Stiffness, Different Collagen-Network Relaxation](https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/)
 - [Living Collagen Matter research index](https://humanavianaisymbiosis.wordpress.com/research-index/)
 - [Aging Regimes Lab](https://github.com/InquilineKea/fedichev-aging-3d)
