@@ -11,6 +11,15 @@
 >
 > Nothing in this gray note shows on the page.
 
+## Front shelf
+
+- [High-Expressiveness People Atlas (Notion; access may be required)](https://app.notion.com/p/440633681625814baed1fdd6f9183f78)
+- [My favorite books](https://www.alexkchen.com/Historical-Favorite-Books-Google-Books-3f9633681625814d863fd4645331f223)
+- [Questions to ask ANYONE](https://app.notion.com/p/24563368162580a688a6f19da09c8aef)
+- [Sparsity](https://app.notion.com/p/24063368162580aaabb4e7d59ff06a31)
+- [Purity/Noise](https://app.notion.com/p/24063368162580c2a828d82df63c0bfc)
+- [Notes Index — Topics, Questions & Connections](https://app.notion.com/p/3c263368162581a79b73d51f7bafd478)
+
 ## Notes
 
 - [Interests](https://app.notion.com/p/23e63368162580bc850de431b86b4d54): Interests (including things I am too interested in for my own good) (by hand; about me, mind)
