@@ -53,3 +53,10 @@ I like to learn abstract terms in algebraic topology/higher order message passin
 
 Related material-computation ideas: [Mechanics That Computes — Mussel Byssus, Kagome, MXenes, Tungsten & World-Model Breaks](https://app.notion.com/p/3fd63368162581f982d9c510c29cafa5) — heterogeneous stiffness, tensegrity, MXenes and tungsten readout.
 
+## Earlier research and writing
+
+- [The Surface Distribution of Bright, Dark, and Undivided Patera on Io](https://inquilinekea.github.io/alex-k-chen/historical-work/io-paterae.pdf)
+- [Snowball Earth and the Evolution of Complex Life](https://inquilinekea.github.io/alex-k-chen/historical-work/snowball-earth.pdf)
+- [Exponential Profile Fitting on the Unusual SAB(s)bc Galaxy M106](https://inquilinekea.github.io/alex-k-chen/historical-work/m106-profile-fitting.pdf)
+- [Atmospheric Evolution – An Analysis of the Influx and Efflux of the Particles that are Involved](https://inquilinekea.github.io/alex-k-chen/historical-work/atmospheric-evolution.pdf)
+- [Trends in Grain Outputs in the Post-Mao Era: Dynamics, Inputs, and Explanations](https://inquilinekea.github.io/alex-k-chen/historical-work/grain-output.pdf)
