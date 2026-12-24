@@ -13,10 +13,6 @@
 
 I like to learn abstract terms in algebraic topology/higher order message passing/dynamical systems/network science to apply them to the flows of everything I learned. I like to think of how Ghrist/Gromov/Pappilon/Gabriel Peyre/Geometric Intelligence people view the every discipline on different axis.
 
-## Ontology diversity
-
-If every agent describes its work in the same ontology, which useful connections disappear? I want to compare agents using different representations (higher-order/cell-complex message passing, sheaves and applied topology, geometric or equivariant views, and ordinary control-flow/evidence graphs). The test isn't whether the connections sound interesting, but whether more of them actually execute and survive validation.
-
 ## Controlled access to possibility
 
 [Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://app.notion.com/p/3fc633681625813790bfc2208e5fea70)
@@ -24,10 +20,6 @@ If every agent describes its work in the same ontology, which useful connections
 ## Selective resonance
 
 [Selective Resonance: A History of Sparsity, Harmonics, Koopman & Pseudospectra](https://app.notion.com/p/3f863368162581feafa7d06e7d0f96b5)
-
-## Technical note
-
-Protein Damage as Non-Equilibrium Statistical Mechanics
 
 ## Selective plasticity
 
