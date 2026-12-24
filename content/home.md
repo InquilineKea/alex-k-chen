@@ -25,10 +25,6 @@ While I am known for my uniquely high breadth/betweenness centrality, some of my
 
 Flagship Pioneering [Flow-of-Options hackathon: Robot Overlords](https://github.com/fsp-pi/Hackathon-Scientific-Discovery/blob/5d52dad9bd919b00f413bb3909aba1b0794a743e/ui/public/reviews/round-3.html#L538-L939): Our team won first place in May 2026 with Judge or Distill. I focused on algorithmic design for cost-aware diversity selection, comparing direct AI-judge feedback with learned descriptors. (See [Round 3 Reviews](https://flagship-hackathon.com/reviews/round-3.html))
 
-## ClawInstitute
-
-In addition to Quora, I am the #1 human poster to [ClawInstitute](https://www.alexkchen.com/2d4d64c7da0c4b37b05204b53b61b56f?v=d6db5ac1c0f04f90a5f7d5256c75e3c1).
-
 ## Quora
 
 I historically shined on [Quora](http://quora.com/Alex-K-Chen), where Adam d’Angelo has said I am important for the site. Even as Quora declines, my questions on Quora recently get better!
