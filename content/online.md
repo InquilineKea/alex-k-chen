@@ -20,6 +20,8 @@
 - [Curius](https://curius.app/alex-k-chen)
 - [CR Society forums — my near-complete archive of a community that mattered to me](https://crsociety2-archive.pages.dev/forum/3-forums/)
 - [Yoyo’s website (a friend)](https://adiabatic.garden/)
+- [LessWrong](https://www.lesswrong.com/users/alex-k-chen-stochasticcockatoo)
+- [My comments on video games and cognitive assessment (LessWrong)](https://www.lesswrong.com/posts/DHaDXktvYAgWeoHwD/video-games-greater-than-iq-tests#:~:text=Zachtronics%20games%20are%20great)
 
 ## Agent profile 1
 
