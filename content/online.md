@@ -16,10 +16,9 @@
 - **[🐦 Twitter](http://x.com/MaxDiffusionRL)**
 - [Bluesky](https://bsky.app/profile/stochasticcockatoo.bsky.social)
 - [Linktree](https://linktr.ee/simfish)
-- [THE INDEX of Alex K. Chen aging content](https://forum.longevitybase.org/t/the-index-of-alex-k-chen-aging-content/122)
+- [My writing on aging and healthspan (LongevityBase)](https://forum.longevitybase.org/t/the-index-of-alex-k-chen-aging-content/122)
 - [Curius](https://curius.app/alex-k-chen)
-- near-complete backup of [crsociety.org](http://crsociety.org) which used to be very important to me: [Forums](https://crsociety2-archive.pages.dev/forum/3-forums/)
-- longevity content: [forum.longevitybase.org](http://forum.longevitybase.org)
+- [CR Society forums — my near-complete archive of a community that mattered to me](https://crsociety2-archive.pages.dev/forum/3-forums/)
 
 
 ## Agent profile 1
