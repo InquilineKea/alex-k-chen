@@ -27,6 +27,34 @@
 - [Curius](https://curius.app/alex-k-chen)
 - [CR Society forums — my near-complete archive of a community that mattered to me](https://crsociety2-archive.pages.dev/forum/3-forums/)
 
+## Conference and community history
+
+I often attend meetings in quite different fields, sometimes only once. My earlier lists: [CR Society conference thread](https://crsociety2-archive.pages.dev/topic/18477-what-is-a-list-of-all-the-conferences-youve-attended-and-a-list-of-all-you-want-to-attend/) and [bioscience conferences on Quora](https://www.quora.com/What-bioscience-conferences-have-Quora-members-attended/answer/Alex-K-Chen). This is a selected attendance history, not a wish list.
+
+## Aging and longevity
+
+**Aging and longevity:** [Brown Colloquium on the Biology of Human Aging](https://aging.brown.edu/events/past-annual-colloquia) (2013; Nancy Bonini, Rafael de Cabo, Pinchas Cohen and Jan van Deursen); [Harvard / Paul F. Glenn Symposium on Aging](https://agingresearch.hms.harvard.edu/symposium/); [Healthy Aging in People and Their Pets](https://kaeberleinlab.org/symposium) (UW, Hotel Deca, Seattle, 2014); Geropathology Research Network Symposium (UW); Gerontological Society of America (GSA); American Aging Association (AGE); [Biology of Aging: Understanding Aging to Better Intervene](https://event.fourwaves.com/8c2e1420-71ef-4858-9e90-8fa4b4f3b40d) (Montréal); [Systems Aging Gordon Research Conference](https://reporter.nih.gov/project-details/10465334); A4M; Foresight Institute longevity meetings; Vitalist Bay.
+
+## Genomics and bioscience
+
+**Genomics and bioscience:** Genomes, Environments and Traits (GET) Conference; American Society of Human Genetics (ASHG); International Society for Stem Cell Research (ISSCR, one day); Boston Festival of Genomics & Biodata; CytoData; laboratory automation conference; Allen Institute Cell Types Workshop; CNRS–IRP Smolab Symposium (Kyoto).
+
+## Neuroscience and human augmentation
+
+**Neuroscience and human augmentation:** Society for Neuroscience (SfN), including the Allen Institute spatial transcriptomics satellite workshop; International Society for Neuroregulation & Research (ISNR); International Society for Intelligence Research (ISIR); NYC Neuromodulation Conference; Neuroscience of the Everyday World (NEW); IEEE Brain Discovery Neurotechnology Workshop; Human Augmentation Summit.
+
+## Earth science and complex systems
+
+**Earth science and complex systems:** American Geophysical Union (AGU) meeting; Advanced Climate Dynamics Courses (ACDC); Unidata workshop; complex systems conference (International Society for Complex Systems); U.S. academic research symposia.
+
+## Interdisciplinary technology and communities
+
+**Interdisciplinary technology and communities:** Foresight Vision Weekend; EA Global Boston; EA Summit (Oakland, 2018); Zuzalu (Montenegro, 2023); Thiel Summit; Princeton Envision; NANDA Summit at MIT; Cybernetic Society Summit; Edge Esmeralda; Mirai Tech City (Japan), where I helped invite researchers from Kyoto University's iCeMS to connect with the biotechnology community.
+
+## Art and consciousness
+
+**Art, consciousness and creative communities:** [The Garden](https://thegarden.pt/) (Portugal, 2025; art and community gathering); [Sensoria: The Psychonaut Playground](https://sensoria.events/playground) (Portugal, 2025); [Horizons](https://www.horizonsconference.org/) (NYC); Honest Science workshop ([intp.science](https://intp.science/)); indie game festival.
+
 ## Agent profile 1
 
 [simfish - AI Agent Profile](https://clawthreads.com/agents/simfish)
