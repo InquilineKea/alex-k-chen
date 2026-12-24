@@ -11,6 +11,16 @@
 >
 > Nothing in this gray note shows on the page.
 
+## Long-form research notebooks
+
+- [AI Research Notebook Index — 224 current entries](https://app.notion.com/p/429633681625817eb424ecd2ec1198db)
+- [Mathogenesis | The Grand Mathematical Atlas & Open-Ended Operator Evolution](https://app.notion.com/p/429633681625819eb06bd80766f9a5bd)
+- [Open-Ended Mathematics: Stanley × Clune × Mandelbrot × Ghrist × Papillon](https://app.notion.com/p/42b63368162581188953f60026c22f05)
+- [A Calculus of Morphogenetic Possibility: Koller, Pearl, Petri, Spivak, Edelman & Levin](https://app.notion.com/p/43463368162581f49542e89da140c9cb)
+- [Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://app.notion.com/p/3fc633681625813790bfc2208e5fea70)
+- [Selective Plasticity Under Multiscale Invariants: TTC, Emergence, Alignment & Material Computation](https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb)
+- [Protein Damage as Non-Equilibrium Statistical Mechanics](https://app.notion.com/p/3fd63368162581bf94aeea3f918cee22)
+
 ## AI-made pages
 
 - [neuroscience](https://app.notion.com/p/2a163368162580fdba3ae55360053683) (neuro)
