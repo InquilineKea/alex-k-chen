@@ -1,4 +1,4 @@
-# Online
+# Online History
 
 > Change any words below, then press **Commit changes**. The page updates in a minute or two.
 >
@@ -12,6 +12,11 @@
 
 ## Links
 
+- [Quora](https://www.quora.com/profile/Alex-K-Chen)
+- [LessWrong](https://www.lesswrong.com/users/alex-k-chen-stochasticcockatoo)
+- [My comments on video games and cognitive assessment (LessWrong)](https://www.lesswrong.com/posts/DHaDXktvYAgWeoHwD/video-games-greater-than-iq-tests#:~:text=Zachtronics%20games%20are%20great)
+- [Stack Exchange: How will climate change affect the entropy budget of the atmosphere?](https://earthscience.stackexchange.com/questions/50/how-will-climate-change-affect-the-entropy-budget-of-the-atmosphere)
+- [Stack Exchange: Does the Great Pacific Garbage Patch increase sedimentation rates over the patch?](https://earthscience.stackexchange.com/questions/1019/does-the-great-pacific-garbage-patch-increase-sedimentation-rates-over-the-patch)
 - [📧 Email](mailto:simfish+notion@gmail.com)
 - **[🐦 Twitter](http://x.com/MaxDiffusionRL)**
 - [Bluesky](https://bsky.app/profile/stochasticcockatoo.bsky.social)
@@ -19,9 +24,6 @@
 - [My writing on aging and healthspan (LongevityBase)](https://forum.longevitybase.org/t/the-index-of-alex-k-chen-aging-content/122)
 - [Curius](https://curius.app/alex-k-chen)
 - [CR Society forums — my near-complete archive of a community that mattered to me](https://crsociety2-archive.pages.dev/forum/3-forums/)
-- [Yoyo’s website (a friend)](https://adiabatic.garden/)
-- [LessWrong](https://www.lesswrong.com/users/alex-k-chen-stochasticcockatoo)
-- [My comments on video games and cognitive assessment (LessWrong)](https://www.lesswrong.com/posts/DHaDXktvYAgWeoHwD/video-games-greater-than-iq-tests#:~:text=Zachtronics%20games%20are%20great)
 
 ## Agent profile 1
 
