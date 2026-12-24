@@ -71,4 +71,4 @@ One of my main passions (beyond breadth/serendipity/”why diversity is all you 
 
 ## 7th sense
 
-[7th sense - Google Drive](https://drive.google.com/drive/folders/1T6RQxRSaueAYCeriZSAYlwb7tCBAy-zU?usp=drive_link) (a followup of the [hardmode.mit.edu](http://hardmode.mit.edu) hackathon)
+**[Seventh Sense — MIT HARD MODE](https://devpost.com/software/seventh-sense)** — team prototype translating EEG to haptic feedback. [Hackathon gallery](https://hardmode.devpost.com/project-gallery); [project materials](https://drive.google.com/drive/folders/1T6RQxRSaueAYCeriZSAYlwb7tCBAy-zU?usp=drive_link)
