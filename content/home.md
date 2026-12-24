@@ -45,12 +45,6 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 
 [📚 My favorite books](https://www.alexkchen.com/Historical-Favorite-Books-Google-Books-3f9633681625814d863fd4645331f223) · [Google Books original](https://books.google.com/books?hl=en&as_coll=0&num=10&uid=109982067040770166048)| [Notes Index — Topics, Questions & Connections](https://app.notion.com/p/3c263368162581a79b73d51f7bafd478)
 
-## Things I’m wondering about lately
-
-- Can an entropic intermediate change which dopamine-detox pathway actually wins?
-- Which genetic interactions survive when you change the cell state, and can smart experimental design uncover them with fewer runs?
-- When is another measurement worth collecting, rather than better exploiting the data we already have?
-
 ## From my question archive
 
 Six verbatim questions from my Quora archive. The archive records when I last followed them, not the original publication date.
