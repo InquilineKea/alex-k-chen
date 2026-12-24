@@ -11,7 +11,7 @@
 
 ## Intro under your name
 
-I am drawn to complex systems, surprise, latent reservoirs/bursts, polychromic objectives, human/AI symbiosis (eg cyborgism), and like to maximize my catalytic/resonant surface area for [bursting](https://www.amazon.com/Bursts-Patterns-Everything-mail-Crusades/dp/0452297184). I historically shined on [Quora](http://quora.com/Alex-K-Chen), where Adam d’Angelo has said I am important for the site. [Themes from 5 years of Quora questions](https://chatgpt.com/share/69b70f8b-0c94-800c-bf75-88ce644fe6d9).
+I am drawn to high expressiveness, adaptive stochastic resonance, surprise, latent reservoirs/[bursts](https://www.amazon.com/Bursts-Patterns-Everything-mail-Crusades/dp/0452297184), polychromic objectives, human/AI coevolution (eg cyborgism), and like to maximize my catalytic/resonant surface area for bursting. [Themes from 5 years of Quora questions](https://chatgpt.com/share/69b70f8b-0c94-800c-bf75-88ce644fe6d9).
 
 ## Recurring interests
 
@@ -31,7 +31,7 @@ In addition to Quora, I am the #1 human poster to [ClawInstitute](https://www.al
 
 ## Quora
 
-Once upon a time, I was *the* Quora celebrity that all the Quora employees knew. Adam d’Angelo said “I’m important for Quora”. Even as Quora declines, my questions on Quora recently get better!
+I historically shined on [Quora](http://quora.com/Alex-K-Chen), where Adam d’Angelo has said I am important for the site. Even as Quora declines, my questions on Quora recently get better!
 
 ## Core belief
 
@@ -44,3 +44,9 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 ## Books and index links
 
 [📚 My favorite books](https://www.alexkchen.com/Historical-Favorite-Books-Google-Books-3f9633681625814d863fd4645331f223) · [Google Books original](https://books.google.com/books?hl=en&as_coll=0&num=10&uid=109982067040770166048)| [Notes Index — Topics, Questions & Connections](https://app.notion.com/p/3c263368162581a79b73d51f7bafd478)
+
+## Things I’m wondering about lately
+
+- Can an entropic intermediate change which dopamine-detox pathway actually wins?
+- Which genetic interactions survive when you change the cell state, and can smart experimental design uncover them with fewer runs?
+- When is another measurement worth collecting, rather than better exploiting the data we already have?
