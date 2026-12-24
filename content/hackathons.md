@@ -6,7 +6,7 @@
 > - Bold: `**words**`
 > - New item in a list: add a line like `- [words](https://address)`
 > - New section: add a line like `## Any title` with words under it. It shows at the bottom of this tab
-> - To take something off, delete its `##` line and the words under it. To keep it, leave its `##` line as it is
+> - To take something off, delete its `##` line and the words under it. To keep it, leave its `##` line as it i
 >
 > Nothing in this gray note shows on the page.
 
