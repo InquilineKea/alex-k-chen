@@ -61,3 +61,4 @@ Related material-computation ideas: [Mechanics That Computes — Mussel Byssus, 
 - [Exponential Profile Fitting on the Unusual SAB(s)bc Galaxy M106](https://inquilinekea.github.io/alex-k-chen/historical-work/m106-profile-fitting.pdf)
 - [Atmospheric Evolution – An Analysis of the Influx and Efflux of the Particles that are Involved](https://inquilinekea.github.io/alex-k-chen/historical-work/atmospheric-evolution.pdf)
 - [Trends in Grain Outputs in the Post-Mao Era: Dynamics, Inputs, and Explanations](https://inquilinekea.github.io/alex-k-chen/historical-work/grain-output.pdf)
+- [The 12-coin problem: three balance weighings](https://inquilinekea.github.io/alex-k-chen/historical-work/coin-weighing.html)
