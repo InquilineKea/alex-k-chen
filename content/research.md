@@ -25,42 +25,39 @@ If every agent describes its work in the same ontology, the swarm converges on o
 
 [Selective Resonance: A History of Sparsity, Harmonics, Koopman & Pseudospectra](https://app.notion.com/p/3f863368162581feafa7d06e7d0f96b5)
 
-## Mechanics that computes
-
-Related material-computation ideas: [Mechanics That Computes — Mussel Byssus, Kagome, MXenes, Tungsten & World-Model Breaks](https://app.notion.com/p/3fd63368162581f982d9c510c29cafa5) — heterogeneous stiffness, tensegrity, MXenes and tungsten readout.
-
 ## Technical note
 
 Protein Damage as Non-Equilibrium Statistical Mechanics
-
-## AI-scientist loops
-
-[AI-scientist loops: orchestration questions & QD readiness](https://app.notion.com/p/3fb6336816258148a702d0b9cc9f657e) Proposed discovery loops, orchestration questions and ways to test whether diversity contributes useful results.
 
 ## Selective plasticity
 
 [Selective Plasticity Under Multiscale Invariants](https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb) The broader framework: heterogeneous representations, susceptibility, permeability, higher-order and typed message passing, and selective adaptation.
 
-## Oceanography paper
+## Oceanography: Southern Elephant Seals
 
-🌊 [Oceanography paper](https://drive.google.com/file/d/1cig58rPw5dyh0Y5sQq3PnNUrNPuc3_mN/view?usp=sharing)
+[Southern Elephant Seals – How they compare with Argo Floats for Oceanographic Data Collection](https://drive.google.com/file/d/1ztG8AGLIZmilkYKA8PUt31F-Q6E1evFL/view)
 
-## Oceanography paper, Drive file
+## Oceanography: Peru ENSO & Ekman Transport
 
-an oceanography paper [Drive file](https://drive.google.com/file/d/1cig58rPw5dyh0Y5sQq3PnNUrNPuc3_mN/view?usp=sharing)
+[The Effects of Seasonality and ENSO Cycle on the Heat Budget and Ekman Transport on the Waters off the Western Coast of Peru](https://drive.google.com/file/d/1cig58rPw5dyh0Y5sQq3PnNUrNPuc3_mN/view?usp=sharing)
 
-## Oceanography, another one
+## Oceanography: Indian Ocean 32°S Flow
 
-another one:
-
-## Oceanography, another Drive file
-
-[Drive file](https://drive.google.com/file/d/1-OCbNGsry4ndlhM53-gvrnqBdaZUvxw_/view?usp=sharing)
+[Analyzing the Meridional Flow along the Indian Ocean at the 32°S line, including both the Agulhas Current and the Leeuwin Current](https://drive.google.com/file/d/1-OCbNGsry4ndlhM53-gvrnqBdaZUvxw_/view?usp=sharing)
 
 ## AI-drafted: ontology flows
 
-[Ontology-diversity flows: from blind spot to discriminating test](https://app.notion.com/p/3fb6336816258109b572c314a6eb2413) The closest match: independent representations, what each reveals or misses, translation, discriminating tests and correction loops. Explicitly labeled a proposed workflow with an analytic toy example.
+[Ontology-diversity flows: from blind spot to discriminating test](https://app.notion.com/p/3fb6336816258109b572c314a6eb2413) The closest match: independent representations, what each reveals or misses, translation, discriminating tests and correction loops. Explicitly labeled a proposed workflow with an analytic toy example. AI-drafted: the page speaks to you as "your proposed role" and ends with "draft language for review".
 
 ## AI-drafted: decentralization
 
 [Why decentralization fits: compartmentalized modules and cross-platform computation](https://app.notion.com/p/3fb63368162581e08d1df4acbab93710) Protected exploratory branches, different organizational schemes, generator/categorizer/discriminator interactions, and selective exchange.
+
+## AI-drafted: AI-scientist loops
+
+[AI-scientist loops: orchestration questions & QD readiness](https://app.notion.com/p/3fb6336816258148a702d0b9cc9f657e) Proposed discovery loops, orchestration questions and ways to test whether diversity contributes useful results.
+
+## AI-drafted: Mechanics that computes
+
+Related material-computation ideas: [Mechanics That Computes — Mussel Byssus, Kagome, MXenes, Tungsten & World-Model Breaks](https://app.notion.com/p/3fd63368162581f982d9c510c29cafa5) — heterogeneous stiffness, tensegrity, MXenes and tungsten readout.
+
