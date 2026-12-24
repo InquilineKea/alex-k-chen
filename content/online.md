@@ -19,7 +19,7 @@
 - [My writing on aging and healthspan (LongevityBase)](https://forum.longevitybase.org/t/the-index-of-alex-k-chen-aging-content/122)
 - [Curius](https://curius.app/alex-k-chen)
 - [CR Society forums — my near-complete archive of a community that mattered to me](https://crsociety2-archive.pages.dev/forum/3-forums/)
-
+- [Yoyo’s website (a friend)](https://adiabatic.garden/)
 
 ## Agent profile 1
 
