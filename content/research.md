@@ -62,3 +62,6 @@ Related material-computation ideas: [Mechanics That Computes — Mussel Byssus, 
 - [Atmospheric Evolution – An Analysis of the Influx and Efflux of the Particles that are Involved](https://inquilinekea.github.io/alex-k-chen/historical-work/atmospheric-evolution.pdf)
 - [Trends in Grain Outputs in the Post-Mao Era: Dynamics, Inputs, and Explanations](https://inquilinekea.github.io/alex-k-chen/historical-work/grain-output.pdf)
 - [The 12-coin problem: three balance weighings](https://inquilinekea.github.io/alex-k-chen/historical-work/coin-weighing.html)
+- [Why Does the Indian Monsoon Exist? — presentation summary](https://inquilinekea.github.io/alex-k-chen/historical-work/indian-monsoon.html)
+- [Diversity of Aging Across the Tree of Life — original presentation](https://inquilinekea.github.io/alex-k-chen/historical-work/diversity-of-aging.pdf)
+- [Climate Simulations of Tidally Locked Planets](https://inquilinekea.github.io/alex-k-chen/historical-work/tidally-locked-planets.pdf)
