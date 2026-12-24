@@ -33,7 +33,7 @@ I often attend meetings in quite different fields, sometimes only once. My earli
 
 ## Aging and longevity
 
-**Aging and longevity:** [Brown Colloquium on the Biology of Human Aging](https://aging.brown.edu/events/past-annual-colloquia) (2013; Nancy Bonini, Rafael de Cabo, Pinchas Cohen and Jan van Deursen); [Harvard / Paul F. Glenn Symposium on Aging](https://agingresearch.hms.harvard.edu/symposium/); [Healthy Aging in People and Their Pets](https://kaeberleinlab.org/symposium) (UW, Hotel Deca, Seattle, 2014); Geropathology Research Network Symposium (UW); Gerontological Society of America (GSA); American Aging Association (AGE); [Biology of Aging: Understanding Aging to Better Intervene](https://event.fourwaves.com/8c2e1420-71ef-4858-9e90-8fa4b4f3b40d) (Montréal); [Systems Aging Gordon Research Conference](https://reporter.nih.gov/project-details/10465334); A4M; Foresight Institute longevity meetings; Vitalist Bay.
+**Aging and longevity:** [Brown Colloquium on the Biology of Human Aging](https://aging.brown.edu/events/past-annual-colloquia) (Nancy Bonini, Rafael de Cabo, Pinchas Cohen and Jan van Deursen); [Harvard / Paul F. Glenn Symposium on Aging](https://agingresearch.hms.harvard.edu/symposium/); [Healthy Aging in People and Their Pets](https://kaeberleinlab.org/symposium) (UW, Hotel Deca, Seattle); Geropathology Research Network Symposium (UW); Gerontological Society of America (GSA); American Aging Association (AGE); [Biology of Aging: Understanding Aging to Better Intervene](https://event.fourwaves.com/8c2e1420-71ef-4858-9e90-8fa4b4f3b40d) (Montréal); [Systems Aging Gordon Research Conference](https://reporter.nih.gov/project-details/10465334); A4M; Foresight Institute longevity meetings; Vitalist Bay.
 
 ## Genomics and bioscience
 
@@ -49,11 +49,11 @@ I often attend meetings in quite different fields, sometimes only once. My earli
 
 ## Interdisciplinary technology and communities
 
-**Interdisciplinary technology and communities:** Foresight Vision Weekend; EA Global Boston; EA Summit (Oakland, 2018); Zuzalu (Montenegro, 2023); Thiel Summit; Princeton Envision; NANDA Summit at MIT; Cybernetic Society Summit; Edge Esmeralda; Mirai Tech City (Japan), where I helped invite researchers from Kyoto University's iCeMS to connect with the biotechnology community.
+**Interdisciplinary technology and communities:** Foresight Vision Weekend; EA Global Boston; EA Summit (Oakland); Zuzalu (Montenegro); Thiel Summit; Princeton Envision; NANDA Summit at MIT; Cybernetic Society Summit; Edge Esmeralda; Mirai Tech City (Japan), where I helped invite researchers from Kyoto University's iCeMS to connect with the biotechnology community.
 
 ## Art and consciousness
 
-**Art, consciousness and creative communities:** [The Garden](https://thegarden.pt/) (Portugal, 2025; art and community gathering); [Sensoria: The Psychonaut Playground](https://sensoria.events/playground) (Portugal, 2025); [Horizons](https://www.horizonsconference.org/) (NYC); Honest Science workshop ([intp.science](https://intp.science/)); indie game festival.
+**Art, consciousness and creative communities:** [The Garden](https://thegarden.pt/) (Portugal; art and community gathering); [Sensoria: The Psychonaut Playground](https://sensoria.events/playground) (Portugal); [Horizons](https://www.horizonsconference.org/) (NYC); Honest Science workshop ([intp.science](https://intp.science/)); indie game festival.
 
 ## Agent profile 1
 
