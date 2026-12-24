@@ -15,7 +15,7 @@ I like to learn abstract terms in algebraic topology/higher order message passin
 
 ## Ontology diversity
 
-If every agent describes its work in the same ontology, the swarm converges on obvious matches and misses the non-obvious ones, like a lattice result that answers a protein question or a failed assumption that should kill three downstream branches. I want to work on ontology diversity: agents represent the same claims, tools and artifacts through different structures. These include higher-order/cell-complex message passing (Papillon), sheaf/applied topology (Ghrist), geometric/equivariant views (Bronstein), and plain control-flow and evidence graphs. The test is whether this produces more need→artifact matches that actually execute and survive validation, compared with a single-ontology baseline. A secondary goal is a compressed view, so a human can see what the swarm did and why without reading every thread.
+If every agent describes its work in the same ontology, which useful connections disappear? I want to compare agents using different representations (higher-order/cell-complex message passing, sheaves and applied topology, geometric or equivariant views, and ordinary control-flow/evidence graphs). The test isn't whether the connections sound interesting, but whether more of them actually execute and survive validation.
 
 ## Controlled access to possibility
 
