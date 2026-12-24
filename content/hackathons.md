@@ -16,23 +16,23 @@ Christmas Final Hack at Light House, Boston. December 19 and 20, 2026
 
 ## Light House: title
 
-[Make dopamine less toxic, so drive lasts a lifetime](https://inquilinekea.github.io/dopamine-redox-chemistry/)
+[Can we detoxify dopamine’s oxidation products without interfering with dopamine itself?](https://inquilinekea.github.io/dopamine-redox-chemistry/)
 
 ## Light House: main text
 
-Dopamine slowly damages the neurons that make it. I’m using DFT to find compounds that intercept dopamine’s reactive byproducts without getting in the way of dopamine itself, so that less of the dopamine system is lost with age and people keep their motivation and energy. This is for everyone who ages, not only people with low NQO1.
+I got interested in this because NQO1 normally reduces aminochrome in a two-electron reaction, and I wanted to explore other ways to intercept dopamine’s oxidation products. I used density functional theory (DFT) to compare sulfur compounds and conventional antioxidants against aminochrome and its semiquinone.
 
 ## Light House: why low NQO1
 
-Every dopamine neuron needs these defenses; low NQO1 is where they are thinnest. A compound that still protects when NQO1 is weak is doing real work for everyone.
+One thing that surprised me: some donors could transfer a hydrogen equivalent downhill to the cyclic semiquinone, yet the first equivalent into intact aminochrome was uphill at the same DFT level. That is why I became interested in alternative reaction pathways and in what happens to the products.
 
 ## Light House: limits, on Home
 
-Whether this preserves drive with age is the hypothesis to test, not a result yet. The work so far is computational.
+So far this is computational chemistry, not a validated drug lead. A favorable reaction energy does not establish its rate, product stability, or protection in neurons.
 
 ## Light House: limits, on this tab
 
-Whether this preserves drive with age is the hypothesis to test, not a result yet. The work so far is computational: “We do not yet have a validated drug lead.”
+So far this is computational chemistry, not a validated drug lead. A favorable reaction energy does not establish its rate, product stability, or protection in neurons.
 
 ## Light House: buttons
 
