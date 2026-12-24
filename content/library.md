@@ -38,14 +38,6 @@
 - [Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://app.notion.com/p/3fc633681625813790bfc2208e5fea70) (math)
 - [Selective Plasticity Under Multiscale Invariants](https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb) (math)
 
-## Notes Index link
-
-[Notes Index — Topics, Questions & Connections](https://app.notion.com/p/3c263368162581a79b73d51f7bafd478)
-
-## About the index
-
-**Start by question, explore by topic, or follow connections across fields.** The index includes nested notes, bookshelves, model conversations and research collections.
-
 ## What I go deep on
 
 **What I go deep on:** neuroscience & neuromodulation (TMS / tFUS / tACS / BCIs, 40Hz, neurofeedback) · longevity & aging pharmacology (GLP-1s, CR) · reinforcement learning & open-ended intelligence  · [network science & complex systems](https://app.notion.com/p/2aa633681625809da502ee3767688968) · [neuroplasticity & human-intelligence enhancement](https://app.notion.com/p/2bb63368162580f7a24dc9f0314d90ce) · the quantified self, microplastics, adductomics.
@@ -54,10 +46,3 @@
 
 🌌 **exploratory alternative format:** [Enter Alex’s Constellation](https://app.notion.com/p/3ab63368162581bcac01c2288e0c5394)
 
-## Sorted by who wrote it
-
-🚪 **Sorted by who wrote it:** most of the ~150 pages below are pasted model transcripts. If you'd rather only read human-written material, come to **[Start Here](https://app.notion.com/p/3ad633681625813a85def6f96b2b1901)**. The transcripts are indexed and glossed in **The Machine Room**.
-
-## A map into the pages
-
-*A map into the ~150 sub-pages below. (The full list, unsorted, still lives at the bottom.)*
