@@ -14,7 +14,6 @@
 
 - [Same Initial Stiffness, Different Collagen-Network Relaxation](https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/)
 - [Living Collagen Matter research index](https://humanavianaisymbiosis.wordpress.com/research-index/)
-- [Aging Regimes Lab](https://github.com/InquilineKea/fedichev-aging-3d)
 - [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://app.notion.com/p/43563368162581e6ab8ee5f33c72afba) (AI-made)
 
 ## Aurora demo
