@@ -19,6 +19,7 @@
 - [A Calculus of Morphogenetic Possibility: Koller, Pearl, Petri, Spivak, Edelman & Levin](https://app.notion.com/p/43463368162581f49542e89da140c9cb)
 - [Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://app.notion.com/p/3fc633681625813790bfc2208e5fea70)
 - [Selective Plasticity Under Multiscale Invariants: TTC, Emergence, Alignment & Material Computation](https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb)
+- [Collective rules: fractons, frustration & exotic phases (AI dialogue, corrected)](https://inquilinekea.github.io/alex-k-chen/collective-physics.html)
 
 ## AI-made pages
 
