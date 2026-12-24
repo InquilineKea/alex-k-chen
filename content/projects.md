@@ -18,6 +18,10 @@
 
 **〰️ [Twisted Kagome Moiré Bands](https://claude.ai/artifact/7p7v4DmRRdQBzQqwxQBfxV)** — exact supercell band structures of twisted kagome bilayers: how the flat band fragments, which states localize on AA patches, and how bandwidth collapses with twist angle.
 
+## Aurora demo
+
+**🌌 [Aurora — live neurofeedback demo](https://openbci-neurofeedback-demo.stochasticcockatoo.chatgpt.site/neurofeedback_aurora?demo=1)** — 2-channel EEG driving generative music and visuals in a closed loop. Alpha reward, peak alpha frequency, aperiodic (χ) exponent, EMG artifact gating that freezes feedback rather than lying to you, and a small RL loop that learns which pitch/light combinations work for *you*. Runs in a browser; demo mode needs no headset.
+
 ## Notebooks and prototypes
 
 - [Some things I’ve created/built](https://app.notion.com/p/3ad63368162581159b84e8773795ca42)

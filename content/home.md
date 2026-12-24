@@ -13,10 +13,6 @@
 
 I am drawn to complex systems, surprise, latent reservoirs/bursts, polychromic objectives, human/AI symbiosis (eg cyborgism), and like to maximize my catalytic/resonant surface area for [bursting](https://www.amazon.com/Bursts-Patterns-Everything-mail-Crusades/dp/0452297184). I historically shined on [Quora](http://quora.com/Alex-K-Chen), where Adam d’Angelo has said I am important for the site. [Themes from 5 years of Quora questions](https://chatgpt.com/share/69b70f8b-0c94-800c-bf75-88ce644fe6d9).
 
-## Aurora demo
-
-**🌌 [Aurora — live neurofeedback demo](https://openbci-neurofeedback-demo.stochasticcockatoo.chatgpt.site/neurofeedback_aurora?demo=1)** — 2-channel EEG driving generative music and visuals in a closed loop. Alpha reward, peak alpha frequency, aperiodic (χ) exponent, EMG artifact gating that freezes feedback rather than lying to you, and a small RL loop that learns which pitch/light combinations work for *you*. Runs in a browser; demo mode needs no headset.
-
 ## Recurring interests
 
 While I am known for my uniquely high breadth/betweenness centrality, some of my more recurrent interests are in categorizing all forms of computational/agentic diversity, the dopaminergic system, brain health/”cognitive control”, seeing the unseen, ontologies for scientific/agent diversity, entropy, and pre-paradigmatic disciplines.
