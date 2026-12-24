@@ -17,6 +17,7 @@
 - [My comments on video games and cognitive assessment (LessWrong)](https://www.lesswrong.com/posts/DHaDXktvYAgWeoHwD/video-games-greater-than-iq-tests#:~:text=Zachtronics%20games%20are%20great)
 - [Stack Exchange: How will climate change affect the entropy budget of the atmosphere?](https://earthscience.stackexchange.com/questions/50/how-will-climate-change-affect-the-entropy-budget-of-the-atmosphere)
 - [Stack Exchange: Does the Great Pacific Garbage Patch increase sedimentation rates over the patch?](https://earthscience.stackexchange.com/questions/1019/does-the-great-pacific-garbage-patch-increase-sedimentation-rates-over-the-patch)
+- [Cognito Mentoring — adviser on scientific research and intellectual growth](https://cognitomentoring.org/people/)
 - [📧 Email](mailto:simfish+notion@gmail.com)
 - **[🐦 Twitter](http://x.com/MaxDiffusionRL)**
 - [Bluesky](https://bsky.app/profile/stochasticcockatoo.bsky.social)
