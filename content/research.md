@@ -55,6 +55,7 @@ Related material-computation ideas: [Mechanics That Computes — Mussel Byssus, 
 
 ## Earlier research and writing
 
+- [Measuring the Peak Velocity over Dispersion versus Ellipticity in a N-body Simulation of a Disk Galaxy — Alex K. Chen & Victor P. Debattista (archived draft)](https://inquilinekea.github.io/alex-k-chen/historical-work/barred-spiral-simulation.pdf)
 - [The Surface Distribution of Bright, Dark, and Undivided Patera on Io](https://inquilinekea.github.io/alex-k-chen/historical-work/io-paterae.pdf)
 - [Snowball Earth and the Evolution of Complex Life](https://inquilinekea.github.io/alex-k-chen/historical-work/snowball-earth.pdf)
 - [Exponential Profile Fitting on the Unusual SAB(s)bc Galaxy M106](https://inquilinekea.github.io/alex-k-chen/historical-work/m106-profile-fitting.pdf)
