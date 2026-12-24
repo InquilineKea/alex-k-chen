@@ -19,7 +19,6 @@
 - [A Calculus of Morphogenetic Possibility: Koller, Pearl, Petri, Spivak, Edelman & Levin](https://app.notion.com/p/43463368162581f49542e89da140c9cb)
 - [Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://app.notion.com/p/3fc633681625813790bfc2208e5fea70)
 - [Selective Plasticity Under Multiscale Invariants: TTC, Emergence, Alignment & Material Computation](https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb)
-- [Protein Damage as Non-Equilibrium Statistical Mechanics](https://app.notion.com/p/3fd63368162581bf94aeea3f918cee22)
 
 ## AI-made pages
 
