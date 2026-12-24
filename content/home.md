@@ -50,3 +50,16 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 - Can an entropic intermediate change which dopamine-detox pathway actually wins?
 - Which genetic interactions survive when you change the cell state, and can smart experimental design uncover them with fewer runs?
 - When is another measurement worth collecting, rather than better exploiting the data we already have?
+
+## From my question archive
+
+Six verbatim questions from my Quora archive. The archive records when I last followed them, not the original publication date.
+
+- Are attention, scale, and diversity really all you need? Or do you need more? (last followed: Mar 4)
+- Is adaptive stochastic resonance critical for human-AI symbiosis? (last followed: Mar 8)
+- Does interpretability research (eg sparse autoencoders) better control for confounding than perturbation methods in neuroscience? (last followed: 1y)
+- Is dS/dq (change in entropy) higher for the atmosphere than the oceans? (last followed: 1y)
+- Would a friendly artificial superintelligence be a Taoist ruler? (last followed: 1y)
+- Can neuronal stem cells (esp in organoids) excrete exophers? (last followed: 2y)
+
+[Full question archive](https://app.notion.com/p/32463368162580a3aaa6e661f99d987e) · [Themes from five years of Quora questions](https://chatgpt.com/share/69b70f8b-0c94-800c-bf75-88ce644fe6d9)
